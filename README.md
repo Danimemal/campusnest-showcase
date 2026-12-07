@@ -103,14 +103,14 @@ The app is **multi-school from day one**:
 
 ## How I built it with Claude
 
-I'm a student developer, and Campus Nest is my first app of this size. I built it solo with **Claude Code**, Anthropic's AI coding agent.
+Campus Nest started with Apex Study. My classmate Oluwadamilare Emmanuel Afuwajomo came up with the idea and the name: we ran a WhatsApp study group where we taught our classmates before tests, and Apex Study grew out of those sessions. I'm the developer. I turned the idea into a working app with **Claude Code**, Anthropic's AI coding agent, and it's my first app of this size.
 
-- **I own the product.** I wrote the roadmap (10 build phases), made the design calls, and decided how each feature should behave for students on my campus.
+- **We shape the product together.** Emmanuel brought the Apex Study idea and how students actually study. I wrote the build roadmap (10 phases), made the design calls, and decided how each feature should behave for students on our campus.
 - **Claude did most of the engineering.** It wrote and refactored the code, designed the database tables, security rules and migrations, and explained each step in plain language as it went.
 - **Every feature was tested in a real browser.** Claude ran a production build at phone size, signed in with throwaway test accounts, and clicked through each feature before anything was committed.
 - **Rules carried across sessions.** A project notes file held the standing rules: no secrets in code, security rules on every table, skeleton loaders on every page. Every session followed them.
 
-Working this way let one student ship work that would normally need a small team, while still understanding and owning every decision.
+Working this way let two students ship work that would normally need a full team, while we still understand and own every decision.
 
 ---
 
